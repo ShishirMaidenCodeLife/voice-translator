@@ -1,6 +1,6 @@
 # Voice Translator
 
-A small command-line voice translator built with free Google APIs:
+A command-line voice translator built with free Google APIs:
 
 - **Speech-to-text** via Google's Web Speech API (through `SpeechRecognition`)
 - **Translation** via Google Translate's free, unofficial endpoint (no API key needed)
